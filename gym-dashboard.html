@@ -3938,17 +3938,15 @@
             }
 
             if (!authenticated) {
-                // Not authenticated for this role. Show Unified Login Modal.
-                document.getElementById('login-email-field').value = '';
-                document.getElementById('login-password-field').value = '';
-                document.getElementById('login-role-field').value = roleKey; // Pre-select role
-                openModal('passcode-modal');
-                
-                // Reset role switcher active states to currentActiveRole
-                document.getElementById("role-btn-owner").classList.toggle("active", currentActiveRole === 'owner');
-                document.getElementById("role-btn-trainer").classList.toggle("active", currentActiveRole === 'trainer');
-                document.getElementById("role-btn-student").classList.toggle("active", currentActiveRole === 'student');
-                return;
+                // Demo mode: no credentials needed — enter directly as the requested role
+                const demoUsers = {
+                    owner: { email: 'owner@gojim.com', role: 'owner', name: 'Mock Owner', linkedId: 'downtown', demo: true },
+                    trainer: { email: 'trainer@gojim.com', role: 'trainer', name: 'King Zarips', linkedId: 'king', demo: true },
+                    client: { email: 'client@gojim.com', role: 'client', name: 'Bessie Cooper', linkedId: 'bessie', demo: true }
+                };
+                const sessionUser = demoUsers[expectedDbRole] || demoUsers.owner;
+                localStorage.setItem('gojim_auth_user', JSON.stringify(sessionUser));
+                authenticated = true;
             }
 
             previousActiveRole = currentActiveRole === 'owner' ? previousActiveRole : currentActiveRole;
