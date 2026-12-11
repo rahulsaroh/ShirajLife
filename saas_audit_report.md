@@ -245,7 +245,7 @@ A client linking to a real gym gets `downtown` as their gymId. They will never a
 
 ### IMP-8 — `login.html` is Orphaned / Legacy
 
-**Location:** `g:\My Drive\Apps\Website\login.html`
+**Location:** `F:\My Drive\Life\Future Creation\Apps\Website\login.html`
 
 The old login page still exists and points to a passcode-based system. Any link to `/login.html` bypasses the new unified auth system on `gym-dashboard.html`.
 

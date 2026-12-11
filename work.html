@@ -14,8 +14,18 @@
         })();
     </script>
 
-    <title>Portfolio Vault &amp; Products | Shiraj Life</title>
-    <meta name="description" content="A complete directory of production applications, Etsy digital products, SaaS dashboards, and open-source systems.">
+    <title>Portfolio Vault &amp; Case Studies | Shiraj Life</title>
+    <meta name="description" content="Explore 18+ production SaaS platforms, Flutter mobile apps, AI automation pipelines, and BI systems built by Shiraj Life. Request a similar build.">
+    <link rel="canonical" href="https://shirajlife.com/work.html">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://shirajlife.com/work.html">
+    <meta property="og:title" content="Portfolio Vault &amp; Case Studies | Shiraj Life">
+    <meta property="og:description" content="18+ production SaaS platforms, Flutter apps, AI automation pipelines, and BI systems with measurable ROI.">
+    <meta property="og:image" content="https://shirajlife.com/hero-network-bg.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Portfolio Vault &amp; Case Studies | Shiraj Life">
+    <meta name="twitter:description" content="18+ production SaaS platforms, Flutter apps, AI automation pipelines, and BI systems.">
+    <meta name="twitter:image" content="https://shirajlife.com/hero-network-bg.png">
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="stylesheet" href="shared.css">
@@ -65,6 +75,85 @@
 
         .work-card.is-hidden {
             display: none !important;
+        }
+
+        .card-preview-strip {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            padding: 8px 12px;
+            margin-bottom: 14px;
+            border-radius: var(--r-md);
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.08), rgba(59, 130, 246, 0.06));
+            border: 1px solid var(--border);
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            color: var(--txt-1);
+        }
+
+        .card-preview-status {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: 600;
+            color: var(--txt-0);
+        }
+
+        .card-preview-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--glow-clr, var(--acc));
+            box-shadow: 0 0 8px var(--glow-clr, var(--acc));
+        }
+
+        .work-card-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .card-footer-left {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .card-build-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 5px 10px;
+            border-radius: 999px;
+            font-size: 0.74rem;
+            font-weight: 600;
+            color: var(--acc);
+            background: rgba(16, 185, 129, 0.10);
+            border: 1px solid rgba(16, 185, 129, 0.28);
+            text-decoration: none;
+            transition: background 0.2s ease, transform 0.2s ease;
+        }
+
+        .card-build-cta:hover {
+            background: var(--acc);
+            color: #fff;
+            transform: translateY(-1px);
+        }
+
+        .vault-cta-banner {
+            margin-top: var(--sp-xl);
+            padding: 32px;
+            border-radius: var(--r-lg);
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.10), rgba(59, 130, 246, 0.08));
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            flex-wrap: wrap;
         }
     </style>
 </head>
@@ -290,8 +379,9 @@
 
 				<!-- Category Filter Bar -->
 				<div class="filter-bar reveal">
-					<button class="filter-btn active" data-filter="all">All Products (16)</button>
+					<button class="filter-btn active" data-filter="all">All Products (18)</button>
 					<button class="filter-btn" data-filter="saas">SaaS &amp; Platforms (4)</button>
+					<button class="filter-btn" data-filter="ai">AI Automation (4)</button>
 					<button class="filter-btn" data-filter="mobile">Mobile &amp; Desktop (7)</button>
 					<button class="filter-btn" data-filter="client">Client Brand Builds (3)</button>
 					<button class="filter-btn" data-filter="data">Open Data &amp; Tools (2)</button>
@@ -299,7 +389,7 @@
 
 				<div class="work-grid" id="vault-grid">
 					<!-- Project 1: Forge Coding Agent (SaaS / Desktop IDE) -->
-					<div class="work-card card-dev reveal" data-category="saas" onclick="window.location.href='forge-agent.html'" style="transition-delay: 0.03s; --glow-clr: #38bdf8; --glow-clr-glow: rgba(56, 189, 248, 0.12); --glow-clr-glow-lg: rgba(56, 189, 248, 0.25);">
+					<div class="work-card card-dev reveal" data-category="saas ai" onclick="window.location.href='forge-agent.html'" style="transition-delay: 0.03s; --glow-clr: #38bdf8; --glow-clr-glow: rgba(56, 189, 248, 0.12); --glow-clr-glow-lg: rgba(56, 189, 248, 0.25);">
 						<div class="work-card-content">
 							<div class="work-card-meta">
 								<span class="tag">AI Agent IDE</span>
@@ -589,7 +679,7 @@
 					</div>
 
 					<!-- Project 16: gstack Agent Runner (Data / Automation) -->
-					<div class="work-card card-data reveal" data-category="data" onclick="window.location.href='gstack-runner.html'" style="transition-delay: 0.33s; --glow-clr: #f59e0b; --glow-clr-glow: rgba(245, 158, 11, 0.12);">
+					<div class="work-card card-data reveal" data-category="data ai" onclick="window.location.href='gstack-runner.html'" style="transition-delay: 0.33s; --glow-clr: #f59e0b; --glow-clr-glow: rgba(245, 158, 11, 0.12);">
 						<div class="work-card-content">
 							<div class="work-card-meta">
 								<span class="tag">Automation</span>
@@ -607,6 +697,58 @@
 							</svg>
 						</div>
 					</div>
+
+					<!-- Project 17: Weekly Tech News AI Video Pipeline -->
+					<div class="work-card card-dev reveal" data-category="ai" onclick="window.location.href='video-lab.html'" style="transition-delay: 0.35s; --glow-clr: #a855f7; --glow-clr-glow: rgba(168, 85, 247, 0.12);">
+						<div class="work-card-content">
+							<div class="work-card-meta">
+								<span class="tag">AI Video Pipeline</span>
+								<span class="tag">Remotion / React</span>
+								<span class="tag">Python + FFmpeg</span>
+							</div>
+							<h3 class="work-card-title">Weekly Tech News AI Video Engine</h3>
+							<p class="work-card-desc">End-to-end automated YouTube production pipeline: AI news curation, script synthesis, neural TTS voiceover, Remotion motion graphics, and 1080p render.</p>
+						</div>
+						<div class="work-card-footer">
+							<span class="btn-text" style="font-size: 0.8rem;">Explore Video Lab</span>
+							<svg viewBox="0 0 24 24" style="width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.5;">
+								<line x1="5" y1="12" x2="19" y2="12" />
+								<polyline points="12 5 19 12 12 19" />
+							</svg>
+						</div>
+					</div>
+
+					<!-- Project 18: AI Social Media Growth Engine -->
+					<div class="work-card card-dev reveal" data-category="ai" onclick="window.location.href='contact.html?project=AI+Social+Media+Growth+Engine&type=AI+Automation+%26+Agents'" style="transition-delay: 0.37s; --glow-clr: #ec4899; --glow-clr-glow: rgba(236, 72, 153, 0.12);">
+						<div class="work-card-content">
+							<div class="work-card-meta">
+								<span class="tag">AI Agents</span>
+								<span class="tag">Playwright</span>
+								<span class="tag">Auto-Publishing</span>
+							</div>
+							<h3 class="work-card-title">AI Social Media Growth Engine</h3>
+							<p class="work-card-desc">Automated daily AI &amp; GitHub trend researcher, 1080x1350 visual card generator, and scheduled multi-platform publishing workflow.</p>
+						</div>
+						<div class="work-card-footer">
+							<span class="btn-text" style="font-size: 0.8rem;">Request Custom Pipeline</span>
+							<svg viewBox="0 0 24 24" style="width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.5;">
+								<line x1="5" y1="12" x2="19" y2="12" />
+								<polyline points="12 5 19 12 12 19" />
+							</svg>
+						</div>
+					</div>
+                </div>
+
+                <div class="vault-cta-banner reveal">
+                    <div>
+                        <span class="section-eyebrow" style="margin-bottom:6px; display:inline-block;">Custom Engineering</span>
+                        <h3 style="margin:0 0 6px; font-size:1.35rem; color:var(--txt-0);">Need a system like these built for your business?</h3>
+                        <p style="margin:0; color:var(--txt-1); font-size:0.95rem;">Book a free 15-minute architecture &amp; ROI audit — get a fixed-scope roadmap in 24 hours.</p>
+                    </div>
+                    <div style="display:flex; gap:12px; flex-wrap:wrap;">
+                        <a href="contact.html?offer=free-audit" class="btn btn-primary" data-track="work_bottom_audit">Book Free 15-Min Audit &rarr;</a>
+                        <a href="https://wa.me/917715962857?text=Hi%20Shiraj%2C%20I%20saw%20your%20Portfolio%20Vault%20and%20want%20to%20build%20a%20similar%20system." target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-track="work_bottom_whatsapp">WhatsApp Direct</a>
+                    </div>
                 </div>
             </div>
         </section>
@@ -687,6 +829,41 @@
                 });
             });
 
+            /* ─── VISUAL PREVIEW STRIPS & DIRECT INQUIRY CTAS ─── */
+            document.querySelectorAll('.work-card').forEach(card => {
+                const content = card.querySelector('.work-card-content');
+                const titleEl = card.querySelector('.work-card-title');
+                const tags = Array.from(card.querySelectorAll('.tag')).map(t => t.textContent.trim());
+                const title = titleEl ? titleEl.textContent.trim() : 'Custom System';
+
+                if (content && !card.querySelector('.card-preview-strip')) {
+                    const strip = document.createElement('div');
+                    strip.className = 'card-preview-strip';
+                    const statusLabel = card.classList.contains('card-client') ? 'Client Live' :
+                        (card.getAttribute('data-category') || '').includes('ai') ? 'AI Pipeline' : 'Production Build';
+                    strip.innerHTML = `<span class="card-preview-status"><span class="card-preview-dot"></span>${statusLabel}</span><span>${tags.slice(0, 2).join(' · ') || 'Live System'}</span>`;
+                    content.insertBefore(strip, content.firstChild);
+                }
+
+                const footer = card.querySelector('.work-card-footer');
+                if (footer && !footer.querySelector('.card-build-cta')) {
+                    const leftWrap = document.createElement('span');
+                    leftWrap.className = 'card-footer-left';
+                    while (footer.firstChild) {
+                        leftWrap.appendChild(footer.firstChild);
+                    }
+                    footer.appendChild(leftWrap);
+
+                    const cta = document.createElement('a');
+                    cta.className = 'card-build-cta';
+                    cta.href = `contact.html?project=${encodeURIComponent(title)}&subject=${encodeURIComponent('Build something like ' + title)}`;
+                    cta.setAttribute('data-track', `work_build_similar_${title.toLowerCase().replace(/[^a-z0-9]+/g, '_')}`);
+                    cta.textContent = 'Build similar →';
+                    cta.addEventListener('click', (e) => e.stopPropagation());
+                    footer.appendChild(cta);
+                }
+            });
+
             /* ─── CATEGORY FILTER LOGIC ─── */
             const filterBtns = document.querySelectorAll('.filter-btn');
             const vaultCards = document.querySelectorAll('#vault-grid .work-card');
@@ -699,8 +876,8 @@
                     const filter = btn.getAttribute('data-filter');
 
                     vaultCards.forEach(card => {
-                        const cat = card.getAttribute('data-category');
-                        if (filter === 'all' || cat === filter) {
+                        const cats = (card.getAttribute('data-category') || '').split(/\s+/);
+                        if (filter === 'all' || cats.includes(filter)) {
                             card.classList.remove('is-hidden');
                         } else {
                             card.classList.add('is-hidden');
@@ -710,6 +887,7 @@
             });
         });
     </script>
+    <script src="site-interactive.js"></script>
 </body>
 
 </html>

@@ -14,8 +14,18 @@
         })();
     </script>
 
-    <title>Get in Touch | Shiraj Life - Systems Engineering &amp; Operations Architecture</title>
-    <meta name="description" content="Initiate a dialogue. Contact Shiraj for SaaS architecture, database automation, Flutter projects, or financial BI modeling.">
+    <title>Book Free 15-Min Audit &amp; Contact | Shiraj Life - Systems Engineering</title>
+    <meta name="description" content="Book a free 15-minute architecture &amp; ROI audit or scope your SaaS, Flutter app, AI automation, or BI system with Shiraj Life.">
+    <link rel="canonical" href="https://shirajlife.com/contact.html">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://shirajlife.com/contact.html">
+    <meta property="og:title" content="Book Free 15-Min Architecture Audit | Shiraj Life">
+    <meta property="og:description" content="Scope your SaaS, Flutter app, AI automation, or BI system. Get a clear roadmap, timeline, and ROI estimate in 15 minutes.">
+    <meta property="og:image" content="https://shirajlife.com/hero-network-bg.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Book Free 15-Min Architecture Audit | Shiraj Life">
+    <meta name="twitter:description" content="Scope your SaaS, Flutter app, AI automation, or BI system with Shiraj Life.">
+    <meta name="twitter:image" content="https://shirajlife.com/hero-network-bg.png">
     <link rel="icon" type="image/png" href="favicon.png">
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <link rel="stylesheet" href="shared.css">
@@ -154,6 +164,98 @@
             color: #ef4444;
             display: block;
         }
+
+        .form-row-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+
+        @media (max-width: 640px) {
+            .form-row-2 {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .audit-offer-card {
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.10), rgba(59, 130, 246, 0.06));
+            border: 1px solid rgba(16, 185, 129, 0.35);
+            border-radius: var(--r-lg);
+            padding: 20px 22px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .audit-offer-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--acc);
+        }
+
+        .audit-offer-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--txt-0);
+            margin: 0;
+        }
+
+        .audit-offer-list {
+            margin: 0;
+            padding-left: 18px;
+            font-size: 0.88rem;
+            color: var(--txt-1);
+            line-height: 1.6;
+        }
+
+        .cta-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 6px;
+        }
+
+        .whatsapp-cta-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 11px 18px;
+            border-radius: var(--r-md);
+            background: #16a34a;
+            color: #ffffff;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+
+        .whatsapp-cta-btn:hover {
+            background: #15803d;
+            transform: translateY(-1px);
+        }
+
+        .post-submit-handoff {
+            display: none;
+            margin-top: 10px;
+            padding: 14px 16px;
+            border-radius: var(--r-md);
+            background: rgba(22, 163, 74, 0.1);
+            border: 1px solid rgba(22, 163, 74, 0.35);
+            font-size: 0.88rem;
+            color: var(--txt-0);
+        }
+
+        .post-submit-handoff.visible {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
     </style>
 </head>
 
@@ -224,29 +326,46 @@
         <section id="contact">
             <div class="container">
                 <div class="section-header reveal">
-                    <span class="section-eyebrow">Connect</span>
-                    <h2 class="section-title">Initiate a dialogue.</h2>
+                    <span class="section-eyebrow">Free 15-Min Architecture &amp; ROI Audit</span>
+                    <h2 class="section-title">Scope your build. Ship in weeks.</h2>
                 </div>
 
                 <div class="contact-grid">
                     <div class="contact-info reveal" style="transition-delay:0.08s;">
+                        <div class="audit-offer-card">
+                            <span class="audit-offer-badge">&#9889; Free Discovery &amp; System Audit</span>
+                            <h3 class="audit-offer-title">Get a 15-min technical roadmap &amp; fixed-scope quote</h3>
+                            <ul class="audit-offer-list">
+                                <li>Pinpoint manual bottlenecks costing your team 10+ hrs/week</li>
+                                <li>Architecture blueprint (Flutter, SaaS, AI Agents, or BI)</li>
+                                <li>Clear timeline, milestone breakdown &amp; ROI estimate</li>
+                            </ul>
+                            <div class="cta-stack">
+                                <a href="https://wa.me/917715962857?text=Hi%20Shiraj%2C%20I%27d%20like%20to%20book%20the%20Free%2015-Min%20Architecture%20%26%20ROI%20Audit." class="whatsapp-cta-btn" target="_blank" rel="noopener noreferrer" data-track="contact_whatsapp_audit">
+                                    Chat on WhatsApp Now &rarr;
+                                </a>
+                                <a href="#contact-form" class="btn btn-secondary" data-track="contact_scroll_form">
+                                    Fill Project Brief
+                                </a>
+                            </div>
+                        </div>
+
                         <p class="contact-sub">
-                            I am open to discussions regarding database automation, Flutter development projects,
-                            local-first architectures, or structured athletic programming.
+                            Direct engineering partner for SaaS platforms, Flutter mobile apps, AI automation pipelines, and financial BI systems. Response within 4 business hours.
                         </p>
                         <div class="contact-methods">
-                            <a href="mailto:rahulsaroh007@gmail.com" class="contact-method">
+                            <a href="mailto:rahulsaroh007@gmail.com" class="contact-method" data-track="contact_email">
                                 <svg viewBox="0 0 24 24">
                                     <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
                                     <polyline points="22,6 12,13 2,6" />
                                 </svg>
                                 rahulsaroh007@gmail.com
                             </a>
-                            <a href="https://wa.me/917715962857" class="contact-method" target="_blank" rel="noopener noreferrer">
+                            <a href="https://wa.me/917715962857?text=Hi%20Shiraj%2C%20I%20want%20to%20discuss%20a%20project." class="contact-method" target="_blank" rel="noopener noreferrer" data-track="contact_whatsapp_direct">
                                 <svg viewBox="0 0 24 24">
                                     <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
                                 </svg>
-                                +91 77159 62857
+                                +91 77159 62857 (WhatsApp Direct)
                             </a>
                             <a href="https://instagram.com/rahulshiraj" class="contact-method" target="_blank" rel="noopener noreferrer">
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -262,47 +381,112 @@
                                     <line x1="2" y1="12" x2="22" y2="12" />
                                     <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
                                 </svg>
-                                Mumbai, Maharashtra, India
+                                Mumbai, India &bull; Serving Global Clients
                             </div>
                         </div>
-                        <div class="contact-qr" style="margin-top: 2rem; display: flex; flex-direction: column; gap: 0.5rem;">
+                        <div class="contact-qr" style="margin-top: 1.5rem; display: flex; flex-direction: column; gap: 0.5rem;">
                             <span class="form-label" style="font-size: 0.75rem; letter-spacing: 0.05em; text-transform: uppercase;">Scan to connect on Instagram</span>
-                            <img src="instagram_qr.png" alt="Instagram @rahulshiraj QR Code" style="max-width: 180px; width: 100%; height: auto; border-radius: 12px; box-shadow: var(--sh-md); border: 1px solid var(--border); transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform='scale(1)'">
+                            <img src="instagram_qr.png" alt="Instagram @rahulshiraj QR Code" style="max-width: 160px; width: 100%; height: auto; border-radius: 12px; box-shadow: var(--sh-md); border: 1px solid var(--border); transition: transform 0.3s ease;" onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform='scale(1)'">
                         </div>
                     </div>
 
                     <div class="reveal" style="transition-delay:0.18s;">
                         <form action="https://formsubmit.co/rahulsaroh007@gmail.com" method="POST" class="contact-form" id="contact-form">
-                            <div class="form-group">
-                                <label for="name" class="form-label">full_name</label>
-                                <input type="text" id="name" name="name" class="form-input"
-                                    placeholder="e.g. Rahul Sharma" required autocomplete="name">
+                            <input type="hidden" name="_subject" value="New Qualified Lead — shirajlife.com">
+                            <input type="hidden" name="_cc" value="shiraj.life@gmail.com">
+                            <input type="hidden" name="utm_source" id="utm_source" value="">
+                            <input type="hidden" name="utm_medium" id="utm_medium" value="">
+                            <input type="hidden" name="utm_campaign" id="utm_campaign" value="">
+                            <input type="hidden" name="referrer" id="lead_referrer" value="">
+                            <input type="hidden" name="offer" id="lead_offer" value="standard">
+
+                            <div class="form-row-2">
+                                <div class="form-group">
+                                    <label for="name" class="form-label">full_name *</label>
+                                    <input type="text" id="name" name="name" class="form-input"
+                                        placeholder="e.g. Rahul Sharma" required autocomplete="name">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email" class="form-label">work_email *</label>
+                                    <input type="email" id="email" name="email" class="form-input"
+                                        placeholder="e.g. rahul@company.com" required autocomplete="email">
+                                </div>
+                            </div>
+
+                            <div class="form-row-2">
+                                <div class="form-group">
+                                    <label for="company" class="form-label">company_or_brand</label>
+                                    <input type="text" id="company" name="company" class="form-input"
+                                        placeholder="e.g. Acme Fitness / Solo Founder" autocomplete="organization">
+                                </div>
+                                <div class="form-group">
+                                    <label for="project_type" class="form-label">project_type *</label>
+                                    <select id="project_type" name="project_type" class="form-input" required>
+                                        <option value="">Select system type...</option>
+                                        <option value="SaaS / Web Platform">SaaS / Web Platform</option>
+                                        <option value="Flutter Mobile App">Flutter Mobile App (iOS &amp; Android)</option>
+                                        <option value="AI Automation & Agents">AI Automation &amp; Agent Pipeline</option>
+                                        <option value="BI / Spreadsheet System">BI Dashboard / Spreadsheet System</option>
+                                        <option value="High-Converting Website">High-Converting Brand Website</option>
+                                        <option value="Free 15-Min Architecture Audit">Free 15-Min Architecture Audit</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-row-2">
+                                <div class="form-group">
+                                    <label for="budget" class="form-label">estimated_budget *</label>
+                                    <select id="budget" name="budget" class="form-input" required>
+                                        <option value="">Select budget range...</option>
+                                        <option value="Under ₹25k / $300">Under ₹25k / $300 (Audit / Quick Fix)</option>
+                                        <option value="₹25k–₹75k / $300–$900">₹25k–₹75k / $300–$900 (MVP / Automation)</option>
+                                        <option value="₹75k–₹2L / $900–$2.5k">₹75k–₹2L / $900–$2.5k (Full App / SaaS)</option>
+                                        <option value="₹2L+ / $2.5k+">₹2L+ / $2.5k+ (Enterprise / Multi-System)</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="timeline" class="form-label">target_timeline *</label>
+                                    <select id="timeline" name="timeline" class="form-input" required>
+                                        <option value="">Select timeline...</option>
+                                        <option value="ASAP (< 2 weeks)">ASAP (&lt; 2 weeks)</option>
+                                        <option value="2–4 weeks">2–4 weeks</option>
+                                        <option value="1–2 months">1–2 months</option>
+                                        <option value="Flexible / Exploring">Flexible / Exploring</option>
+                                    </select>
+                                </div>
                             </div>
 
                             <div class="form-group">
-                                <label for="email" class="form-label">email_address</label>
-                                <input type="email" id="email" name="email" class="form-input"
-                                    placeholder="e.g. rahul@example.com" required autocomplete="email">
-                            </div>
-
-                            <div class="form-group">
-                                <label for="subject" class="form-label">subject_focus</label>
+                                <label for="subject" class="form-label">subject_focus *</label>
                                 <input type="text" id="subject" name="subject" class="form-input"
-                                    placeholder="e.g. App Dev Project / Collaboration" required>
+                                    placeholder="e.g. Build a Gym SaaS / Automate Reporting" required>
                             </div>
 
                             <div class="form-group">
-                                <label for="message" class="form-label">detailed_message</label>
+                                <label for="message" class="form-label">project_goals_and_bottlenecks *</label>
                                 <textarea id="message" name="message" class="form-input"
-                                    placeholder="Describe project parameters, timelines, or topics..."
+                                    placeholder="What manual bottleneck or product goal are we solving? Include links or current tools if any..."
                                     required></textarea>
                             </div>
 
                             <span id="form-status" class="form-status"></span>
 
-                            <button type="submit" class="btn btn-primary" style="align-self:flex-start;">
-                                Send Message
-                            </button>
+                            <div class="cta-stack">
+                                <button type="submit" class="btn btn-primary" data-track="contact_form_submit_btn">
+                                    Request Audit &amp; Quote &rarr;
+                                </button>
+                                <a href="https://wa.me/917715962857?text=Hi%20Shiraj%2C%20I%20want%20to%20scope%20a%20project." class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-track="contact_form_whatsapp_alt">
+                                    Or WhatsApp Directly
+                                </a>
+                            </div>
+
+                            <div id="post-submit-handoff" class="post-submit-handoff">
+                                <strong>Want an instant reply?</strong>
+                                <span>Send your brief straight to WhatsApp so we can lock in your 15-min audit slot today.</span>
+                                <a id="whatsapp-handoff-link" href="https://wa.me/917715962857" target="_blank" rel="noopener noreferrer" class="whatsapp-cta-btn" style="align-self:flex-start;" data-track="contact_post_submit_whatsapp">
+                                    Open Pre-Filled WhatsApp Brief &rarr;
+                                </a>
+                            </div>
                         </form>
                     </div>
                 </div>
@@ -328,11 +512,36 @@
                 header.classList.toggle('scrolled', window.scrollY > 24);
             }, { passive: true });
 
-            /* Pre-populate subject from URL search parameter */
+            /* Pre-populate qualification fields & UTM attribution from URL */
             const urlParams = new URLSearchParams(window.location.search);
             const subjectParam = urlParams.get('subject');
-            if (subjectParam && document.getElementById('subject')) {
+            const projectParam = urlParams.get('project');
+            const offerParam = urlParams.get('offer');
+            const typeParam = urlParams.get('type');
+
+            if (projectParam && document.getElementById('subject')) {
+                document.getElementById('subject').value = `Build similar to ${projectParam}`;
+            } else if (subjectParam && document.getElementById('subject')) {
                 document.getElementById('subject').value = subjectParam;
+            } else if (offerParam === 'free-audit' && document.getElementById('subject')) {
+                document.getElementById('subject').value = 'Free 15-Min Architecture & ROI Audit';
+            }
+
+            if (offerParam && document.getElementById('lead_offer')) {
+                document.getElementById('lead_offer').value = offerParam;
+            }
+            if (offerParam === 'free-audit' && document.getElementById('project_type')) {
+                document.getElementById('project_type').value = 'Free 15-Min Architecture Audit';
+            } else if (typeParam && document.getElementById('project_type')) {
+                document.getElementById('project_type').value = typeParam;
+            }
+
+            if (window.getShirajAttribution) {
+                const attr = window.getShirajAttribution();
+                if (document.getElementById('utm_source')) document.getElementById('utm_source').value = attr.utm_source || '';
+                if (document.getElementById('utm_medium')) document.getElementById('utm_medium').value = attr.utm_medium || '';
+                if (document.getElementById('utm_campaign')) document.getElementById('utm_campaign').value = attr.utm_campaign || '';
+                if (document.getElementById('lead_referrer')) document.getElementById('lead_referrer').value = attr.referrer || '';
             }
 
             /* Theme toggle */
@@ -369,19 +578,48 @@
             /* Contact form handler (AJAX fallback to native submit) */
             const contactForm = document.getElementById('contact-form');
             const formStatus = document.getElementById('form-status');
+            const handoffBox = document.getElementById('post-submit-handoff');
+            const handoffLink = document.getElementById('whatsapp-handoff-link');
 
             if (contactForm) {
                 contactForm.addEventListener('submit', e => {
                     const name = document.getElementById('name').value.trim();
                     const email = document.getElementById('email').value.trim();
+                    const company = (document.getElementById('company')?.value || '').trim();
+                    const projectType = document.getElementById('project_type').value;
+                    const budget = document.getElementById('budget').value;
+                    const timeline = document.getElementById('timeline').value;
                     const subject = document.getElementById('subject').value.trim();
                     const message = document.getElementById('message').value.trim();
+                    const offer = document.getElementById('lead_offer')?.value || 'standard';
 
-                    if (!name || !email || !subject || !message) {
+                    if (!name || !email || !projectType || !budget || !timeline || !subject || !message) {
                         e.preventDefault();
                         formStatus.className = 'form-status error';
-                        formStatus.textContent = 'Please fill out all required fields.';
+                        formStatus.textContent = 'Please complete all required qualification fields.';
                         return;
+                    }
+
+                    const waText = encodeURIComponent(
+                        `Hi Shiraj, I just submitted a brief on shirajlife.com:\n` +
+                        `• Name: ${name}${company ? ' (' + company + ')' : ''}\n` +
+                        `• Type: ${projectType}\n` +
+                        `• Budget: ${budget}\n` +
+                        `• Timeline: ${timeline}\n` +
+                        `• Focus: ${subject}\n` +
+                        `• Notes: ${message}`
+                    );
+                    if (handoffLink) {
+                        handoffLink.href = `https://wa.me/917715962857?text=${waText}`;
+                    }
+
+                    if (window.shirajTrack) {
+                        window.shirajTrack('lead_submit', {
+                            project_type: projectType,
+                            budget: budget,
+                            timeline: timeline,
+                            offer: offer
+                        });
                     }
 
                     // If running locally as a file, simulate successful submission to prevent FormSubmit blocking on local files
@@ -389,7 +627,8 @@
                         e.preventDefault();
                         formStatus.className = 'form-status success';
                         formStatus.style.display = 'block';
-                        formStatus.textContent = `Thank you, ${name}! (Local Simulation: Enquiry recorded successfully. Real emails will send once hosted on a live web server).`;
+                        formStatus.textContent = `Thank you, ${name}! (Local Simulation: Qualified brief recorded).`;
+                        if (handoffBox) handoffBox.classList.add('visible');
                         contactForm.reset();
                         return;
                     }
@@ -398,25 +637,37 @@
                     e.preventDefault();
                     formStatus.className = '';
                     formStatus.style.display = 'block';
-                    formStatus.textContent = 'Sending…';
+                    formStatus.textContent = 'Sending qualified brief…';
 
                     fetch("https://formsubmit.co/ajax/rahulsaroh007@gmail.com", {
                         method: "POST",
-                        headers: { 
+                        headers: {
                             'Content-Type': 'application/json',
                             'Accept': 'application/json'
                         },
                         body: JSON.stringify({
+                            _subject: `New Qualified Lead (${projectType} | ${budget}) — shirajlife.com`,
+                            _cc: "shiraj.life@gmail.com",
                             name: name,
                             email: email,
+                            company: company || 'N/A',
+                            project_type: projectType,
+                            budget: budget,
+                            timeline: timeline,
+                            offer: offer,
                             subject: subject,
-                            message: message
+                            message: message,
+                            utm_source: document.getElementById('utm_source')?.value || '',
+                            utm_medium: document.getElementById('utm_medium')?.value || '',
+                            utm_campaign: document.getElementById('utm_campaign')?.value || '',
+                            referrer: document.getElementById('lead_referrer')?.value || ''
                         })
                     })
                     .then(response => {
                         if (response.ok) {
                             formStatus.className = 'form-status success';
-                            formStatus.textContent = `Thank you, ${name}! Your message has been sent successfully.`;
+                            formStatus.textContent = `Thank you, ${name}! Your brief is in — expect a reply within 4 business hours.`;
+                            if (handoffBox) handoffBox.classList.add('visible');
                             contactForm.reset();
                         } else {
                             throw new Error("Submission failed");

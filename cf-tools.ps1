@@ -176,7 +176,9 @@ function Deploy-Pages {
 
     $iconsDir = Join-Path $PSScriptRoot "icons"
     if (Test-Path $iconsDir) {
-        Copy-Item -Recurse $iconsDir -Destination (Join-Path $dist "icons") -Force
+        $distIcons = Join-Path $dist "icons"
+        if (Test-Path $distIcons) { Remove-Item -Recurse -Force $distIcons }
+        Copy-Item -Recurse $iconsDir -Destination $distIcons -Force
     }
     
     $workerFile = Join-Path $PSScriptRoot "_worker.js"

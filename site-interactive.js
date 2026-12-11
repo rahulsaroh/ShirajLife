@@ -348,8 +348,59 @@
         }
     });
 
+    // ==========================================
+    // 4. FUNNEL TELEMETRY & UTM ATTRIBUTION
+    // ==========================================
+    function captureUtmParams() {
+        try {
+            const params = new URLSearchParams(window.location.search);
+            const existing = JSON.parse(sessionStorage.getItem('shiraj_utm') || '{}');
+            const utm = {
+                utm_source: params.get('utm_source') || existing.utm_source || '',
+                utm_medium: params.get('utm_medium') || existing.utm_medium || '',
+                utm_campaign: params.get('utm_campaign') || existing.utm_campaign || '',
+                referrer: existing.referrer || document.referrer || 'direct',
+                landing_page: existing.landing_page || window.location.pathname
+            };
+            sessionStorage.setItem('shiraj_utm', JSON.stringify(utm));
+            return utm;
+        } catch (e) {
+            return {};
+        }
+    }
+
+    window.getShirajAttribution = captureUtmParams;
+
+    window.shirajTrack = function (eventName, payload) {
+        try {
+            const utm = captureUtmParams();
+            const entry = Object.assign({
+                event: eventName,
+                path: window.location.pathname,
+                ts: new Date().toISOString()
+            }, utm, payload || {});
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push(entry);
+            const log = JSON.parse(localStorage.getItem('shiraj_funnel_events') || '[]');
+            log.push(entry);
+            if (log.length > 50) log.splice(0, log.length - 50);
+            localStorage.setItem('shiraj_funnel_events', JSON.stringify(log));
+        } catch (e) { /* ignore storage errors */ }
+    };
+
+    document.addEventListener('click', (e) => {
+        const el = e.target.closest('[data-track]');
+        if (el) {
+            window.shirajTrack('cta_click', {
+                label: el.getAttribute('data-track'),
+                href: el.getAttribute('href') || ''
+            });
+        }
+    });
+
     // Auto-init on load
     document.addEventListener('DOMContentLoaded', () => {
+        captureUtmParams();
         if (document.getElementById('hero-term-invest')) {
             calcHeroTerminalWealth();
         }
